@@ -9,6 +9,11 @@ M.S. Business Analytics candidate and Mathematics graduate with experience build
 Contact me if you'd like to work together or just want to talk data!
 
 ### Selected work
+**[YouTube Video Views Modeling](https://github.com/0GregoryJ/youtube-success-modeling)** - Built a predictive model and accompanying analysis to answer two questions:
+1. **Which publishing decisions maximize views and revenue?** A model predicts views from publish-time information only, and the predicted change in views is converted to dollars.
+2. **How do comments change as videos get more popular?** A sentiment model scores comments, and the results are compared across view levels.
+
+Integrated data from the YouTube Data API and HuggingFace into a DuckDB warehouse, build analytical data models with dbt + SQL, and performed predictions and analyses in Python.
 
 **[Greenhouse Automation and Analytics](https://github.com/0GregoryJ/greenhouse-automation-and-analytics)** - Automated ventilation and irrigation in my greenhouse and delivered historical analytics. Used sensors and a Raspberry Pi to trigger pump and fan runs to keep soil moisture and air temperature in optimal windows; streamed real-time data to a Kafka broker on AWS to power a FastAPI dashboard, delivering live readings and calculations as well as historical analytics with an AI-analyst that queries governed metrics. [Live Dashboard ↗](https://greenhouse.gregoryjoshua.com)
 
